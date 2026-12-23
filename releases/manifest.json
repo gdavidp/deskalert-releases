@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0-pilot.19",
-  "url": "https://github.com/gdavidp/deskalert-releases/releases/download/v2.0.0-pilot.19/DeskAlert.exe",
-  "sha256": "4207a08754c4719c3c39e0c0df356f7854e85eb40726ad62eb31dc4acf01b43c",
-  "size": 14169368,
-  "published_at": "2026-11-18T04:46:19Z",
-  "notes": "Signed by the publisher (Authenticode through Microsoft), so Windows and antivirus can identify it; otherwise the same as pilot.18"
+  "version": "2.1.0",
+  "url": "https://github.com/gdavidp/deskalert-releases/releases/download/v2.1.0/DeskAlert.exe",
+  "sha256": "976b7219d9e77c44dffb2140e6c2c9a0e88c217587cb31a3fbb75e83c1085fc6",
+  "size": 18474264,
+  "published_at": "2026-12-23T05:31:13Z",
+  "notes": "Light, Dark or System appearance, in the tray menu under Appearance"
 }

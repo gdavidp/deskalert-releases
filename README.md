@@ -1,7 +1,7 @@
 # Desk Alert releases
 
-Signed Windows builds of Desk Alert 2.0, the EGW2 911 notification client. This repository holds binaries only — no source.
+Signed Windows builds of Desk Alert, the EGW-NG 911 notification client. This repository holds binaries only — no source.
 
-Each release carries `DeskAlert-<version>.exe`, its `.sha256`, and `manifest.json` with an Ed25519 signature (`manifest.json.sig`). Desk Alert checks the latest release, verifies the signature against the key built into the client, and offers the update from its tray menu ("Check for updates").
+Each release carries `DeskAlert.exe`, its `.sha256`, and `manifest.json` with an Ed25519 signature (`manifest.json.sig`). Desk Alert checks the latest release, verifies the signature against the key built into the client, and offers the update from its tray menu ("Check for updates").
 
-Builds are unsigned for Authenticode during the pilot; Windows SmartScreen will warn on first run (More info → Run anyway).
+Builds are Authenticode-signed by Greg Patterson. Windows SmartScreen may still warn about a new release (More info → check the publisher → Run anyway).
